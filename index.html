@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Home | Jovian Rodents Farm</title>
+    <link rel="icon" href="images/logo.jpg">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.4/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .animals {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 26px
+        }
+
+        .animals .card {
+            width: calc((100% - 104px)/5);
+            min-height: 318px;
+            padding: 30px 24px;
+            display: flex;
+            flex-direction: column;
+            cursor: pointer;
+            transition: .3s
+        }
+
+        .animals .card.on {
+            border-color: var(--g)
+        }
+
+        .animals img {
+            width: 100%;
+            height: 175px;
+            object-fit: contain;
+            mix-blend-mode: multiply;
+            margin-bottom: 10px
+        }
+
+        .animals h3 {
+            font-size: 22px
+        }
+
+        .animals .go {
+            float: none;
+            align-self: flex-end;
+            margin-top: auto;
+            width: 40px;
+            height: 40px
+        }
+
+        @media(max-width:1050px) {
+            .animals .card {
+                width: calc((100% - 52px)/3)
+            }
+        }
+
+        @media(max-width:640px) {
+            .animals {
+                gap: 14px
+            }
+
+            .animals .card {
+                width: calc((100% - 14px)/2);
+                min-height: 250px;
+                padding: 18px 14px
+            }
+
+            .animals img {
+                height: 120px
+            }
+
+            .animals h3 {
+                font-size: 17px
+            }
+        }
+    </style>
+    <style>
+        .animals .card {
+            min-height: 0;
+            padding: 16px 14px;
+            align-items: center;
+            text-align: center
+        }
+
+        .animals img {
+            height: 120px;
+            margin-bottom: 8px
+        }
+
+        .animals h3 {
+            font-size: 17px;
+            margin-bottom: 4px
+        }
+
+        .animals .more {
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--g)
+        }
+
+        .animals .more i {
+            font-size: 11px;
+            display: inline-block;
+            transition: .3s
+        }
+
+        .animals .card:hover .more i {
+            transform: translateX(4px)
+        }
+
+        .set .detail>img {
+            object-fit: contain;
+            mix-blend-mode: multiply;
+            background: #fff
+        }
+
+        @media(max-width:640px) {
+            .animals .card {
+                min-height: 0;
+                padding: 12px 8px
+            }
+
+            .animals img {
+                height: 95px
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <p class="top">Quality Rodents Available | Live &amp; Frozen | Transport Available | Call 73055 53729</p>
+    <header><a href="index.html"><img src="images/logo.jpg" alt="Jovian Rodents Farm"></a><button id="menu"
+            aria-label="Menu" aria-expanded="false"><i class="bi bi-list"></i></button>
+        <nav><a href="index.html" class=active>Home</a><a href="live-animals.html">Live Animal</a><a
+                href="frozen-animals.html">Frozen Animal</a><a href="about.html">About Us</a><a
+                href="gallery.html">Gallery</a><a href="contact.html">Contact</a></nav>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="slide on"><img src="images/banner.jpg" alt="">
+                <div class="wrap">
+                    <div>
+                        <h1>Quality Rodents. <em>Reliable Supply.</em></h1>
+                        <p>Live and frozen feeder rodents, plus selected small animal breeds.</p><a class="btn"
+                            href="https://wa.me/917305553729?text=I%20want%20to%20order">WhatsApp to Order <i
+                                class="bi bi-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="slide "><img src="images/gerbils.jpg" alt="">
+                <div class="wrap">
+                    <div>
+                        <h1>Hamsters, Gerbils <em>&amp; Guinea Pigs</em></h1>
+                        <p>Ask about selected breeds, availability and transport.</p><a class="btn"
+                            href="live-animals.html">Explore Animals <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="slide "><img src="images/mice.jpg" alt="">
+                <div class="wrap">
+                    <div>
+                        <h1>Frozen feeders <em>in many sizes</em></h1>
+                        <p>Pinkies, fuzzy, mice and rats. Bulk enquiries welcome.</p><a class="btn"
+                            href="frozen-animals.html">View Frozen <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="dots"></div>
+        </section>
+        <div class="wrap strip rv"><a href="tel:+917305553729"><i class="bi bi-telephone"></i><span><small>Call
+                        us</small><b>73055 53729</b></span></a><a href="https://wa.me/917305553729?text=Hello"><i
+                    class="bi bi-whatsapp"></i><span><small>WhatsApp</small><b>73055 53729</b></span></a><a
+                href="mailto:jovianrodentsfarm@gmail.com"><i
+                    class="bi bi-envelope"></i><span><small>Email</small><b>jovianrodentsfarm@gmail.com</b></span></a>
+        </div>
+        <div class="ticker" aria-hidden="true">
+            <div><span>Live & Frozen</span><span>Transport Available</span><span>Feeding Mice</span><span>Feeding
+                    Rats</span><span>Hamsters</span><span>Gerbils</span><span>Guinea Pigs</span><span>Call 73055
+                    53729</span><span>Live & Frozen</span><span>Transport Available</span><span>Feeding
+                    Mice</span><span>Feeding Rats</span><span>Hamsters</span><span>Gerbils</span><span>Guinea
+                    Pigs</span><span>Call 73055 53729</span></div>
+        </div>
+        <section id="range">
+            <div class="wrap">
+                <div class="sh"><span class="eyebrow">Our range</span>
+                    <h2>Our <em>Animals</em></h2>
+                    <p>Click an animal to see details and enquire.</p>
+                </div>
+                <div class="tabs"><button class="btn" data-set="live">Live Animals</button><button class="btn line"
+                        data-set="frozen">Frozen Animals</button></div>
+                <div class="set" data-name="live">
+                    <div class="animals"><button class="card animal on"><img src="images/rat.jpg" alt="Rats">
+                            <h3>Rats</h3><span class="more">View details <i class="bi bi-arrow-right"></i></span>
+                        </button><button class="card animal"><img src="images/mice.jpg" alt="Mice">
+                            <h3>Mice</h3><span class="more">View details <i class="bi bi-arrow-right"></i></span>
+                        </button><button class="card animal"><img src="images/guinea.jpg" alt="Guinea Pigs">
+                            <h3>Guinea Pigs</h3><span class="more">View details <i class="bi bi-arrow-right"></i></span>
+                        </button><button class="card animal"><img src="images/gerbil.jpg" alt="Gerbils">
+                            <h3>Gerbils</h3><span class="more">View details <i class="bi bi-arrow-right"></i></span>
+                        </button><button class="card animal"><img src="images/hamster.jpg" alt="Hamsters">
+                            <h3>Hamsters</h3><span class="more">View details <i class="bi bi-arrow-right"></i></span>
+                        </button></div>
+                    <article class="detail on"><img src="images/rat.jpg" alt="Rats">
+                        <div><span class="eyebrow">live animal</span>
+                            <h3>Rats</h3>
+                            <p>Live feeder rats.</p>
+                            <p><i class="bi bi-check-circle-fill"></i> Transport arrangements available<br><i
+                                    class="bi bi-check-circle-fill"></i> Please confirm stock before ordering</p>
+                        </div>
+                        <div class="spec">
+                            <h3>Specifications</h3>
+                            <ul>
+                                <li><span>Types</span><b>White, Dumbo, Hooded</b></li>
+                                <li><span>Booking</span><b>Lab rats in advance</b></li>
+                                <li><span>Availability</span><b>On request</b></li>
+                            </ul><a class="btn green" href="https://wa.me/917305553729?text=Enquiry%3A%20Rats">Enquire
+                                Now <i class="bi bi-chevron-right"></i></a>
+                        </div>
+                    </article>
+                    <article class="detail"><img src="images/mice.jpg" alt="Mice">
+                        <div><span class="eyebrow">live animal</span>
+                            <h3>Mice</h3>
+                            <p>Live feeder mice.</p>
+                            <p><i class="bi bi-check-circle-fill"></i> Transport arrangements available<br><i
+                                    class="bi bi-check-circle-fill"></i> Please confirm stock before ordering</p>
+                        </div>
+                        <div class="spec">
+                            <h3>Specifications</h3>
+                            <ul>
+                                <li><span>Types</span><b>Albino, Fancy colour</b></li>
+                                <li><span>Booking</span><b>Lab mice in advance</b></li>
+                                <li><span>Availability</span><b>On request</b></li>
+                            </ul><a class="btn green" href="https://wa.me/917305553729?text=Enquiry%3A%20Mice">Enquire
+                                Now <i class="bi bi-chevron-right"></i></a>
+                        </div>
+                    </article>
+                    <article class="detail"><img src="images/guinea.jpg" alt="Guinea Pigs">
+                        <div><span class="eyebrow">live animal</span>
+                            <h3>Guinea Pigs</h3>
+                            <p>Different varieties and colours.</p>
+                            <p><i class="bi bi-check-circle-fill"></i> Transport arrangements available<br><i
+                                    class="bi bi-check-circle-fill"></i> Please confirm stock before ordering</p>
+                        </div>
+                        <div class="spec">
+                            <h3>Specifications</h3>
+                            <ul>
+                                <li><span>Types</span><b>Abyssinian, Peruvian, Silky</b></li>
+                                <li><span>Availability</span><b>On request</b></li>
+                            </ul><a class="btn green"
+                                href="https://wa.me/917305553729?text=Enquiry%3A%20Guinea%20Pigs">Enquire Now <i
+                                    class="bi bi-chevron-right"></i></a>
+                        </div>
+                    </article>
+                    <article class="detail"><img src="images/gerbil.jpg" alt="Gerbils">
+                        <div><span class="eyebrow">live animal</span>
+                            <h3>Gerbils</h3>
+                            <p>Selected varieties and breeding pairs may be available.</p>
+                            <p><i class="bi bi-check-circle-fill"></i> Transport arrangements available<br><i
+                                    class="bi bi-check-circle-fill"></i> Please confirm stock before ordering</p>
+                        </div>
+                        <div class="spec">
+                            <h3>Specifications</h3>
+                            <ul>
+                                <li><span>Pairs</span><b>Breeder pairs</b></li>
+                                <li><span>Availability</span><b>On request</b></li>
+                            </ul><a class="btn green"
+                                href="https://wa.me/917305553729?text=Enquiry%3A%20Gerbils">Enquire Now <i
+                                    class="bi bi-chevron-right"></i></a>
+                        </div>
+                    </article>
+                    <article class="detail"><img src="images/hamster.jpg" alt="Hamsters">
+                        <div><span class="eyebrow">live animal</span>
+                            <h3>Hamsters</h3>
+                            <p>Syrian and dwarf hamsters.</p>
+                            <p><i class="bi bi-check-circle-fill"></i> Transport arrangements available<br><i
+                                    class="bi bi-check-circle-fill"></i> Please confirm stock before ordering</p>
+                        </div>
+                        <div class="spec">
+                            <h3>Specifications</h3>
+                            <ul>
+                                <li><span>Types</span><b>Syrian, Dwarf</b></li>
+                                <li><span>Minimum order</span><b>30 pieces</b></li>
+                                <li><span>Availability</span><b>On request</b></li>
+                            </ul><a class="btn green"
+                                href="https://wa.me/917305553729?text=Enquiry%3A%20Hamsters">Enquire Now <i
+                                    class="bi bi-chevron-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+                <div class="set" data-name="frozen" hidden>
+                    <div class="animals"><button class="card animal on"><img src="images/rat.jpg" alt="Frozen Rats">
+                            <h3>Frozen Rats</h3><span class="more">View details <i class="bi bi-arrow-right"></i></span>
+                        </button><button class="card animal"><img src="images/mice.jpg" alt="Frozen Mice">
+                            <h3>Frozen Mice</h3><span class="more">View details <i class="bi bi-arrow-right"></i></span>
+                        </button><button class="card animal"><img src="images/pinkies.jpg" alt="Pinkies">
+                            <h3>Pinkies</h3><span class="more">View details <i class="bi bi-arrow-right"></i></span>
+                        </button></div>
+                    <article class="detail on"><img src="images/rat.jpg" alt="Frozen Rats">
+                        <div><span class="eyebrow">frozen animal</span>
+                            <h3>Frozen Rats</h3>
+                            <p>Frozen feeder rats.</p>
+                            <p><i class="bi bi-check-circle-fill"></i> Transport arrangements available<br><i
+                                    class="bi bi-check-circle-fill"></i> Please confirm stock before ordering</p>
+                        </div>
+                        <div class="spec">
+                            <h3>Specifications</h3>
+                            <ul>
+                                <li><span>Sizes</span><b>Pinkies, Fuzzy, 50g, 80–100g, 100–150g</b></li>
+                                <li><span>Availability</span><b>On request</b></li>
+                            </ul><a class="btn green"
+                                href="https://wa.me/917305553729?text=Enquiry%3A%20Frozen%20Rats">Enquire Now <i
+                                    class="bi bi-chevron-right"></i></a>
+                        </div>
+                    </article>
+                    <article class="detail"><img src="images/mice.jpg" alt="Frozen Mice">
+                        <div><span class="eyebrow">frozen animal</span>
+                            <h3>Frozen Mice</h3>
+                            <p>Frozen feeder mice.</p>
+                            <p><i class="bi bi-check-circle-fill"></i> Transport arrangements available<br><i
+                                    class="bi bi-check-circle-fill"></i> Please confirm stock before ordering</p>
+                        </div>
+                        <div class="spec">
+                            <h3>Specifications</h3>
+                            <ul>
+                                <li><span>Sizes</span><b>Pinkies, Fuzzy, 15g, 25g</b></li>
+                                <li><span>Availability</span><b>On request</b></li>
+                            </ul><a class="btn green"
+                                href="https://wa.me/917305553729?text=Enquiry%3A%20Frozen%20Mice">Enquire Now <i
+                                    class="bi bi-chevron-right"></i></a>
+                        </div>
+                    </article>
+                    <article class="detail"><img src="images/pinkies.jpg" alt="Pinkies">
+                        <div><span class="eyebrow">frozen animal</span>
+                            <h3>Pinkies</h3>
+                            <p>Frozen rat and mice pinkies.</p>
+                            <p><i class="bi bi-check-circle-fill"></i> Transport arrangements available<br><i
+                                    class="bi bi-check-circle-fill"></i> Please confirm stock before ordering</p>
+                        </div>
+                        <div class="spec">
+                            <h3>Specifications</h3>
+                            <ul>
+                                <li><span>Quantity</span><b>Ask for stock</b></li>
+                                <li><span>Availability</span><b>On request</b></li>
+                            </ul><a class="btn green"
+                                href="https://wa.me/917305553729?text=Enquiry%3A%20Pinkies">Enquire Now <i
+                                    class="bi bi-chevron-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section>
+            <div class="wrap two">
+                <figure class="rv"><img src="images/banner.jpg" alt="White rat">
+                    <figcaption><b>Transport Available</b>Ask us about your location</figcaption>
+                </figure>
+                <div class="rv"><span class="eyebrow">About us</span>
+                    <h2>Your trusted source for <em>feeder rodents</em></h2>
+                    <p>We specialise in breeding, raising and supplying domesticated rodents and small animals. Our aim
+                        is to provide healthy, quality animals in different varieties and sizes to meet our customers’
+                        requirements.</p>
+                    <p>Laboratory rats and mice are available through advance booking.</p><a class="btn green"
+                        href="about.html">Learn More</a>
+                </div>
+            </div>
+        </section>
+        <section class="tint">
+            <div class="wrap">
+                <div class="sh rv"><span class="eyebrow">Why choose us</span>
+                    <h2>Quality, Care &amp; <em>Reliability</em></h2>
+                    <p></p>
+                </div>
+                <div class="grid three">
+                    <div class="card tilt rv"><i class="bi bi-award"></i>
+                        <h3>Quality Breeding</h3>
+                        <p>Quality-focused breeding and supply.</p>
+                    </div>
+                    <div class="card tilt rv"><i class="bi bi-rulers"></i>
+                        <h3>Many Sizes</h3>
+                        <p>Different breeds, weights and sizes.</p>
+                    </div>
+                    <div class="card tilt rv"><i class="bi bi-snow"></i>
+                        <h3>Live &amp; Frozen</h3>
+                        <p>Both options available.</p>
+                    </div>
+                    <div class="card tilt rv"><i class="bi bi-boxes"></i>
+                        <h3>Bulk Enquiries</h3>
+                        <p>Bulk quantity orders are welcome.</p>
+                    </div>
+                    <div class="card tilt rv"><i class="bi bi-truck"></i>
+                        <h3>Transport</h3>
+                        <p>Transport arrangements available.</p>
+                    </div>
+                    <div class="card tilt rv"><i class="bi bi-whatsapp"></i>
+                        <h3>Easy Ordering</h3>
+                        <p>Friendly support on WhatsApp.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section>
+            <div class="wrap two">
+                <div class="rv">
+                    <h2>Get in <em>touch</em></h2>
+                    <p>For availability, bulk orders and transport details, contact us by phone or WhatsApp.</p>
+                    <p><i class="bi bi-telephone-fill"></i> <a href="tel:+917305553729">+91 73055 53729</a></p>
+                    <p><i class="bi bi-envelope-fill"></i> <a
+                            href="mailto:jovianrodentsfarm@gmail.com">jovianrodentsfarm@gmail.com</a></p>
+                </div>
+                <form id="enquiry" class="card rv">
+                    <h3>Farm Enquiry Form</h3><input name="Name" placeholder="Your name" aria-label="Your name"
+                        required><input name="Contact" placeholder="Contact number" aria-label="Contact number" required
+                        type="tel" inputmode="tel" pattern="(\+91[ ]?)?[6-9][0-9]{4}[ ]?[0-9]{5}"
+                        title="Enter a 10-digit mobile number"><input name="WhatsApp" placeholder="WhatsApp number"
+                        aria-label="WhatsApp number" type="tel" required inputmode="tel"
+                        pattern="(\+91[ ]?)?[6-9][0-9]{4}[ ]?[0-9]{5}" title="Enter a 10-digit mobile number"><input
+                        name="Location" placeholder="Location" aria-label="Location" required><textarea name="Message"
+                        rows="2" placeholder="Message" aria-label="Message" required></textarea><button
+                        class="btn green" value="wa">Send on WhatsApp</button><button class="btn line" value="mail">Send
+                        by Email</button>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="wrap cols">
+            <div><img src="images/logo.jpg" alt="Jovian Rodents Farm">
+                <p>Live and frozen feeder rodents and selected small animals. Quality, care and reliability.</p>
+                <div class="social"><a aria-label="WhatsApp" href="https://wa.me/917305553729?text=Hello"><i
+                            class="bi bi-whatsapp"></i></a><a aria-label="Facebook"
+                        href="https://www.facebook.com/share/1Hp8fqGbNi/"><i class="bi bi-facebook"></i></a></div>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="live-animals.html">Live Animal</a></li>
+                    <li><a href="frozen-animals.html">Frozen Animal</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Terms &amp; Conditions</h4>
+                <ul>
+                    <li><a href="terms-of-use.html">Terms of Use</a></li>
+                    <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                    <li><a href="order-policy.html">Order &amp; Cancellation Policy</a></li>
+                    <li><a href="transport-policy.html">Transport &amp; Delivery Policy</a></li>
+                    <li><a href="animal-care-policy.html">Animal Care &amp; Health Disclaimer</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <ul>
+                    <li><i class="bi bi-telephone-fill"></i> <a href="tel:+917305553729">+91 73055 53729</a></li>
+                    <li><i class="bi bi-envelope-fill"></i> <a
+                            href="mailto:jovianrodentsfarm@gmail.com">jovianrodentsfarm@gmail.com</a></li>
+                    <li><i class="bi bi-globe"></i> www.jovianrodentsfarm.com</li>
+                </ul>
+            </div>
+        </div>
+        <div class="copy">
+            <div class="wrap"><span>© 2026 Jovian Rodents Farm. All Rights Reserved.</span><span>Made with ❤️ by <a
+                        href="https://e2o.world/">E2o Tech</a></span></div>
+        </div>
+    </footer><a class="fab" aria-label="WhatsApp" href="https://wa.me/917305553729?text=Hello"><i
+            class="bi bi-whatsapp"></i></a>
+    <script src="js/script.js"></script>
+    <script>
+        document.querySelectorAll('[data-set]').forEach(btn => btn.onclick = () => {
+            document.querySelectorAll('[data-set]').forEach(b => b.classList.toggle('line', b !== btn));
+            document.querySelectorAll('.set').forEach(set => set.hidden = set.dataset.name !== btn.dataset.set);
+        });
+        document.querySelectorAll('.set').forEach(set => {
+            const cards = set.querySelectorAll('.animal'), panels = set.querySelectorAll('.detail');
+            cards.forEach((card, i) => card.onclick = () => {
+                cards.forEach((c, n) => c.classList.toggle('on', n === i));
+                panels.forEach((p, n) => p.classList.toggle('on', n === i));
+                panels[i].scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+            });
+        });
+    </script>
+</body>
+
+</html>
