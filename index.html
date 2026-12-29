@@ -127,55 +127,83 @@
                 height: 95px
             }
         }
+        /* bigger animal cards: 3 per row */
+.animals .card {
+    width: calc((100% - 52px) / 3);
+    padding: 14px;
+}
+
+.animals img {
+    height: 170px;
+    margin-bottom: 10px;
+}
+
+.animals h3 {
+    font-size: 20px;
+}
+
+@media (max-width: 860px) {
+    .animals .card {
+        width: calc((100% - 26px) / 2);
+    }
+
+    .animals img {
+        height: 130px;
+    }
+}
+
+@media (max-width: 560px) {
+    .animals .card {
+        width: 100%;
+    }
+
+    .animals img {
+        height: 150px;
+    }
+}
     </style>
 </head>
 
 <body>
-    <p class="top">Quality Rodents Available | Live &amp; Frozen | Transport Available | Call 73055 53729</p>
-    <header><a href="index.html"><img src="images/logo.jpg" alt="Jovian Rodents Farm"></a><button id="menu"
-            aria-label="Menu" aria-expanded="false"><i class="bi bi-list"></i></button>
-        <nav><a href="index.html" class=active>Home</a><a href="live-animals.html">Live Animal</a><a
-                href="frozen-animals.html">Frozen Animal</a><a href="about.html">About Us</a><a
-                href="gallery.html">Gallery</a><a href="contact.html">Contact</a></nav>
-    </header>
+   <div id="site-header"></div>
     <main>
         <section class="hero">
-            <div class="slide on"><img src="images/banner.jpg" alt="">
-                <div class="wrap">
-                    <div>
-                        <h1>Quality Rodents. <em>Reliable Supply.</em></h1>
-                        <p>Live and frozen feeder rodents, plus selected small animal breeds.</p><a class="btn"
-                            href="https://wa.me/917305553729?text=I%20want%20to%20order">WhatsApp to Order <i
-                                class="bi bi-arrow-right"></i></a>
-                    </div>
-                </div>
+    <div class="slide right on"><img src="images/banner1.jpg" alt="Live rats and mice">
+        <div class="wrap">
+            <div>
+                <h1>Quality Rodents. <em>Reliable Supply.</em></h1>
+                <p>Live and frozen feeder rodents, plus selected small animal breeds.</p>
+                <a class="btn" href="https://wa.me/917305553729?text=I%20want%20to%20order">WhatsApp to Order <i
+                        class="bi bi-arrow-right"></i></a>
             </div>
-            <div class="slide "><img src="images/gerbils.jpg" alt="">
-                <div class="wrap">
-                    <div>
-                        <h1>Hamsters, Gerbils <em>&amp; Guinea Pigs</em></h1>
-                        <p>Ask about selected breeds, availability and transport.</p><a class="btn"
-                            href="live-animals.html">Explore Animals <i class="bi bi-arrow-right"></i></a>
-                    </div>
-                </div>
+        </div>
+    </div>
+    <div class="slide frozen"><img src="images/banner2.jpg" alt="Frozen rats, mice and pinkies">
+        <div class="wrap">
+            <div>
+                <h1>Frozen Feeders <em>in Many Sizes</em></h1>
+                <p>Pinkies, fuzzy, mice and rats. Bulk enquiries welcome.</p>
+                <a class="btn" href="frozen-animals.html">View Products <i class="bi bi-arrow-right"></i></a>
             </div>
-            <div class="slide "><img src="images/mice.jpg" alt="">
-                <div class="wrap">
-                    <div>
-                        <h1>Frozen feeders <em>in many sizes</em></h1>
-                        <p>Pinkies, fuzzy, mice and rats. Bulk enquiries welcome.</p><a class="btn"
-                            href="frozen-animals.html">View Frozen <i class="bi bi-arrow-right"></i></a>
-                    </div>
-                </div>
+        </div>
+    </div>
+    <div class="slide right"><img src="images/banner3.jpg" alt="Hamsters, gerbils and guinea pigs">
+        <div class="wrap">
+            <div>
+                <h1>Hamsters, Gerbils <em>&amp; Guinea Pigs</em></h1>
+                <p>Ask about selected breeds, availability and transport.</p>
+                <a class="btn" href="live-animals.html">Explore Animals <i class="bi bi-arrow-right"></i></a>
             </div>
-            <div class="dots"></div>
-        </section>
-        <div class="wrap strip rv"><a href="tel:+917305553729"><i class="bi bi-telephone"></i><span><small>Call
+        </div>
+    </div>
+    <div class="dots"></div>
+</section>
+        <!-- <div class="wrap strip rv"><a href="tel:+917305553729"><i class="bi bi-telephone"></i><span><small>Call
                         us</small><b>73055 53729</b></span></a><a href="https://wa.me/917305553729?text=Hello"><i
                     class="bi bi-whatsapp"></i><span><small>WhatsApp</small><b>73055 53729</b></span></a><a
                 href="mailto:jovianrodentsfarm@gmail.com"><i
                     class="bi bi-envelope"></i><span><small>Email</small><b>jovianrodentsfarm@gmail.com</b></span></a>
-        </div>
+        </div> -->
         <div class="ticker" aria-hidden="true">
             <div><span>Live & Frozen</span><span>Transport Available</span><span>Feeding Mice</span><span>Feeding
                     Rats</span><span>Hamsters</span><span>Gerbils</span><span>Guinea Pigs</span><span>Call 73055
@@ -425,51 +453,8 @@
             </div>
         </section>
     </main>
-    <footer>
-        <div class="wrap cols">
-            <div><img src="images/logo.jpg" alt="Jovian Rodents Farm">
-                <p>Live and frozen feeder rodents and selected small animals. Quality, care and reliability.</p>
-                <div class="social"><a aria-label="WhatsApp" href="https://wa.me/917305553729?text=Hello"><i
-                            class="bi bi-whatsapp"></i></a><a aria-label="Facebook"
-                        href="https://www.facebook.com/share/1Hp8fqGbNi/"><i class="bi bi-facebook"></i></a></div>
-            </div>
-            <div>
-                <h4>Quick Links</h4>
-                <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="live-animals.html">Live Animal</a></li>
-                    <li><a href="frozen-animals.html">Frozen Animal</a></li>
-                    <li><a href="about.html">About Us</a></li>
-                    <li><a href="gallery.html">Gallery</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-                </ul>
-            </div>
-            <div>
-                <h4>Terms &amp; Conditions</h4>
-                <ul>
-                    <li><a href="terms-of-use.html">Terms of Use</a></li>
-                    <li><a href="privacy-policy.html">Privacy Policy</a></li>
-                    <li><a href="order-policy.html">Order &amp; Cancellation Policy</a></li>
-                    <li><a href="transport-policy.html">Transport &amp; Delivery Policy</a></li>
-                    <li><a href="animal-care-policy.html">Animal Care &amp; Health Disclaimer</a></li>
-                </ul>
-            </div>
-            <div>
-                <h4>Contact</h4>
-                <ul>
-                    <li><i class="bi bi-telephone-fill"></i> <a href="tel:+917305553729">+91 73055 53729</a></li>
-                    <li><i class="bi bi-envelope-fill"></i> <a
-                            href="mailto:jovianrodentsfarm@gmail.com">jovianrodentsfarm@gmail.com</a></li>
-                    <li><i class="bi bi-globe"></i> www.jovianrodentsfarm.com</li>
-                </ul>
-            </div>
-        </div>
-        <div class="copy">
-            <div class="wrap"><span>© 2026 Jovian Rodents Farm. All Rights Reserved.</span><span>Made with ❤️ by <a
-                        href="https://e2o.world/">E2o Tech</a></span></div>
-        </div>
-    </footer><a class="fab" aria-label="WhatsApp" href="https://wa.me/917305553729?text=Hello"><i
-            class="bi bi-whatsapp"></i></a>
+    <div id="site-footer"></div>
+    <script src="js/layout.js"></script>
     <script src="js/script.js"></script>
     <script>
         document.querySelectorAll('[data-set]').forEach(btn => btn.onclick = () => {

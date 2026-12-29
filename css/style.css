@@ -84,3 +84,22 @@ form#enquiry h3,form#enquiry textarea{grid-column:1/-1}
 form#enquiry input,form#enquiry textarea{padding:10px 12px;min-width:0}
 form#enquiry input:user-invalid,form#enquiry textarea:user-invalid{border-color:#c0392b}
 @media(max-width:480px){form#enquiry{grid-template-columns:1fr}}
+
+/* hero banners */
+.slide>img{width:100%;object-position:left bottom}
+.slide.frozen>img{object-position:right bottom}
+.slide.right .wrap{justify-content:flex-end}
+@media(min-width:861px){
+.slide::after{background:linear-gradient(90deg,#06284acc 25%,#06284a00 60%)}
+.slide.right::after{background:linear-gradient(270deg,#000a 25%,#0000 60%)}}
+/* product photos: show the whole image, badge included */
+.animals img,.set .detail>img,.detail>img,.picks img,.gal img{object-fit:contain;mix-blend-mode:normal}
+
+/* scrolling announcement bar */
+.top { overflow: hidden; padding-left: 0; padding-right: 0; }
+    .marquee { display: flex; width: max-content; animation: marquee 30s linear infinite; }
+    .marquee:hover { animation-play-state: paused; }
+    .marquee-group { display: flex; justify-content: space-around; gap: 24px; min-width: 100vw; padding-right: 24px; box-sizing: border-box; white-space: nowrap; }
+    .top a { color: inherit; text-decoration: none; }
+    .marquee-group > *::after { content: "|"; margin-left: 24px; opacity: .5; }
+    @keyframes marquee { to { transform: translateX(-50%); } }
