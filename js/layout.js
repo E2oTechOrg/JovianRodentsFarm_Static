@@ -13,7 +13,10 @@ const headerHTML = `
         </div>
     </div>
 </div>
-<header><a href="index.html"><img src="images/logo.jpg" alt="Jovian Rodents Farm"></a><button id="menu"
+<header><a class="brand" href="index.html">
+    <img src="images/logo.jpg" alt="">
+    <span><b>JOVIAN RODENTS FARM</b><small>QUALITY • CARE • RELIABILITY</small></span>
+</a><button id="menu"
             aria-label="Menu" aria-expanded="false"><i class="bi bi-list"></i></button>
         <nav><a href="index.html">Home</a><a href="live-animals.html">Live Animal</a><a
                 href="frozen-animals.html">Frozen Animal</a><a href="about.html">About Us</a><a
