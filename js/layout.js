@@ -3,12 +3,12 @@ const headerHTML = `
 <div class="top">
     <div class="marquee">
         <div class="marquee-group">
-            <span>Welcome to Jovian Rodents Farm</span>
-            <span>Quality Rodents Available</span>
-            <span>Live &amp; Frozen</span>
-            <span>Transport Available</span>
-            <a href="tel:+917305553729"><i class="bi bi-telephone-fill"></i> +91 73055 53729</a>
-            <a href="https://wa.me/917305553729?text=Hello"><i class="bi bi-whatsapp"></i> WhatsApp 73055 53729</a>
+            <span>Welcome to JOVIAN RODENTS FARM</span>
+            <span>Mice, Rat, Hamster, Guinea Pig, Gerbils available.</span>
+            <span>Call or WhatsApp
+                <a href="tel:+917305553729"><i class="bi bi-telephone-fill"></i> 7305553729</a>
+                <a href="https://wa.me/917305553729?text=Hello" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+            </span>
             <a href="mailto:jovianrodentsfarm@gmail.com"><i class="bi bi-envelope-fill"></i> jovianrodentsfarm@gmail.com</a>
         </div>
     </div>
